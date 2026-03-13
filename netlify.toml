@@ -1,0 +1,26 @@
+functionsDirectory = "/Users/carsonweso/Documents/arroyo-marketing-web/netlify/functions"
+functionsDirectoryOrigin = "config"
+plugins = []
+headers = []
+redirects = []
+
+[build]
+functions = "/Users/carsonweso/Documents/arroyo-marketing-web/netlify/functions"
+
+  [build.environment]
+
+  [build.processing]
+
+    [build.processing.css]
+
+    [build.processing.html]
+
+    [build.processing.images]
+
+    [build.processing.js]
+
+  [build.services]
+
+[functions]
+
+  [functions."*"]
